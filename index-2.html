@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estrategia de contenido por país — Red de Profesionales × Inteligencia de Sectores</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF7;--card:#FFF;--text:#1A1A18;--text2:#5A5A56;--text3:#8A8A84;--border:#E8E6DF;--co:#C84B31;--co-bg:#FEF0EC;--mx:#6D28D9;--mx-bg:#F3EEFB;--rd:#D97706;--rd-bg:#FEF6E7;--cr:#059669;--cr-bg:#ECFDF5;--pa:#2563EB;--pa-bg:#EFF6FF;--pyme:#0F6E56;--pyme-bg:#E1F5EE;--red:#854F0B;--red-bg:#FAEEDA;--cont:#534AB7;--cont-bg:#EEEDFE;--upsell:#993556;--upsell-bg:#FBEAF0;--pos-c:#C84B31;--nom-c:#2563EB;--multi-c:#059669;--conc-c:#6D28D9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+h1{font-family:'Fraunces',serif;font-size:30px;font-weight:600;letter-spacing:-0.5px;margin-bottom:6px}
+.subtitle{color:var(--text2);font-size:14px;max-width:780px;margin-bottom:32px}
+.source-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px}
+.source-pill{font-size:11px;padding:6px 14px;border-radius:20px;font-weight:500;display:flex;align-items:center;gap:6px}
+.source-pill .dot{width:8px;height:8px;border-radius:50%}
+
+.legend-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin-bottom:36px}
+.legend-title{font-size:13px;font-weight:600;margin-bottom:10px;color:var(--text2);text-transform:uppercase;letter-spacing:0.5px}
+.legend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 24px}
+.legend-item{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text2)}
+.legend-item .ico{width:22px;height:22px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;flex-shrink:0}
+
+.country-section{margin-bottom:48px}
+.country-header{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.country-flag{font-size:28px}
+.country-name{font-family:'Fraunces',serif;font-size:24px;font-weight:600}
+.country-stats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.cs{font-size:11px;padding:4px 10px;border-radius:12px;font-weight:500}
+
+.insight-bar{padding:14px 18px;border-radius:10px;margin-bottom:20px;font-size:13px;line-height:1.5;border-left:4px solid}
+.insight-bar strong{font-weight:600}
+
+.content-table{width:100%;border-collapse:collapse;margin-bottom:8px}
+.content-table th{text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:0.5px;color:var(--text3);padding:8px 10px;border-bottom:1px solid var(--border);font-weight:500}
+.content-table td{padding:10px;border-bottom:1px solid var(--border);vertical-align:top;font-size:13px}
+.content-table tr:last-child td{border-bottom:none}
+.content-table tr:hover{background:#F8F7F4}
+
+.audience-tag{font-size:10px;padding:2px 8px;border-radius:8px;font-weight:500;white-space:nowrap;display:inline-block;margin:1px 2px}
+.at-pyme{background:var(--pyme-bg);color:var(--pyme)}
+.at-red{background:var(--red-bg);color:var(--red)}
+.at-cont{background:var(--cont-bg);color:var(--cont)}
+
+.gap-tag{font-size:10px;padding:2px 8px;border-radius:8px;font-weight:600;white-space:nowrap;display:inline-block}
+.gap-pos{background:#FEF0EC;color:var(--pos-c)}
+.gap-nom{background:#EFF6FF;color:var(--nom-c)}
+.gap-multi{background:#ECFDF5;color:var(--multi-c)}
+.gap-conc{background:#F3EEFB;color:var(--conc-c)}
+
+.sector-name{font-weight:500}
+.mrr-badge{font-size:10px;color:var(--text3);font-weight:400}
+.priority-dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:4px}
+.p-high{background:#C84B31}
+.p-med{background:#D97706}
+.p-low{background:#059669}
+
+.funnel-label{font-size:10px;text-transform:uppercase;letter-spacing:0.5px;color:var(--text3);margin-bottom:2px}
+.title-cell{max-width:320px}
+.why-cell{font-size:12px;color:var(--text2);max-width:220px}
+
+.section-divider{height:1px;background:var(--border);margin:16px 0}
+
+.note-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin-top:40px;font-size:13px;color:var(--text2);line-height:1.6}
+.note-box strong{color:var(--text);font-weight:600}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Estrategia de contenido por país</h1>
+<p class="subtitle">Cruce de 830 solicitudes de la Red de Profesionales + inteligencia de 412 cuentas NPS Promotor. Cada artículo tiene audiencia definida (pyme, contador, o CTA red) y producto Alegra a empujar.</p>
+
+<div class="source-row">
+  <span class="source-pill" style="background:#FEF0EC;color:#993C1D"><span class="dot" style="background:#C84B31"></span>830 solicitudes · Red de Profesionales</span>
+  <span class="source-pill" style="background:#EEEDFE;color:#534AB7"><span class="dot" style="background:#7F77DD"></span>412 cuentas NPS Promotor · Dashboard sectores</span>
+  <span class="source-pill" style="background:#E1F5EE;color:#0F6E56"><span class="dot" style="background:#1D9E75"></span>Gaps de producto · Oportunidad upsell</span>
+</div>
+
+<div class="legend-box">
+  <div class="legend-title">Audiencia de cada contenido</div>
+  <div class="legend-grid">
+    <div class="legend-item"><div class="ico" style="background:var(--pyme-bg);color:var(--pyme)">P</div> <strong>Pyme:</strong> atrae al empresario con su dolor</div>
+    <div class="legend-item"><div class="ico" style="background:var(--red-bg);color:var(--red)">R</div> <strong>Red:</strong> CTA → busca un contador en la red</div>
+    <div class="legend-item"><div class="ico" style="background:var(--cont-bg);color:var(--cont)">C</div> <strong>Contador:</strong> perfil profesional, los atrae a la red</div>
+    <div class="legend-item"><div class="ico" style="background:var(--upsell-bg);color:var(--upsell)">U</div> <strong>Upsell:</strong> contenido que empuja adopción de producto</div>
+  </div>
+  <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+    <span class="gap-tag gap-pos">POS</span>
+    <span class="gap-tag gap-nom">Nómina</span>
+    <span class="gap-tag gap-conc">Conciliación</span>
+    <span class="gap-tag gap-multi">Multipaís</span>
+    <span style="font-size:11px;color:var(--text3);line-height:2">= producto no adoptado (83% solo usa Contabilidad)</span>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- COLOMBIA -->
+<!-- ============================================================ -->
+<div class="country-section">
+  <div class="country-header">
+    <span class="country-flag">&#127464;&#127476;</span>
+    <span class="country-name">Colombia</span>
+  </div>
+  <div class="country-stats">
+    <span class="cs" style="background:var(--co-bg);color:var(--co)">576 solicitudes (70%)</span>
+    <span class="cs" style="background:var(--co-bg);color:var(--co)">~235 promotores (57%)</span>
+    <span class="cs" style="background:#F1F1EE;color:var(--text2)">Bogotá · Medellín · Cali · Pereira</span>
+  </div>
+
+  <div class="insight-bar" style="background:var(--co-bg);border-color:var(--co)">
+    <strong>Cruce clave:</strong> Colombia domina en ambas fuentes. Los sectores con más solicitudes (Serv. Profesionales, Retail, Construcción) coinciden con promotores activos. <strong>El gap más grande es POS:</strong> restaurantes y retail piden POS en las solicitudes y el dashboard confirma que 0% de ellos lo adopta. Contenido de POS aquí tiene triple impacto: SEO + Red + upsell.
+  </div>
+
+  <table class="content-table">
+    <thead><tr><th style="width:30px">#</th><th>Sector × Artículo</th><th>Dolor real (solicitudes)</th><th>Audiencia</th><th>Upsell</th></tr></thead>
+    <tbody>
+    <!-- Gastronomía/Restaurantes -->
+    <tr><td><span class="priority-dot p-high"></span>1</td>
+      <td class="title-cell"><div class="sector-name">Gastronomía / Restaurantes <span class="mrr-badge">MRR $83</span></div>Cómo un POS cambia la rentabilidad de tu restaurante</td>
+      <td class="why-cell">12 solicitudes piden POS + facturación. Dark kitchens en Medellín, restaurantes en Cartagena.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+    <tr><td>2</td>
+      <td class="title-cell"><div class="sector-name">Gastronomía</div>Régimen simple vs ordinario para restaurantes: cuál conviene en 2026</td>
+      <td class="why-cell">"Soy propietario de restaurante, busco régimen SIMPLE, nómina e impuestos."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-nom">Nómina</span></td></tr>
+    <tr><td>3</td>
+      <td class="title-cell"><div class="sector-name">Gastronomía</div>Guía para contadores: cómo asesorar restaurantes que usan Alegra POS</td>
+      <td class="why-cell">Contadores deben saber integrar POS con contabilidad para atender este sector.</td>
+      <td><span class="audience-tag at-cont">Contador</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <!-- Retail -->
+    <tr><td><span class="priority-dot p-high"></span>4</td>
+      <td class="title-cell"><div class="sector-name">Retail / Comercio <span class="mrr-badge">MRR $36</span></div>Inventario y ventas en un solo lugar: cómo dejar Excel con Alegra POS</td>
+      <td class="why-cell">97 menciones de POS/tienda/comercio. Ferreterías, mascotas, empanadas piden POS multi-local.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+    <tr><td>5</td>
+      <td class="title-cell"><div class="sector-name">Retail</div>Cómo implementar POS en varias sucursales y auditar recaudo por punto</td>
+      <td class="why-cell">"Busco auditoría sobre proceso contable y de recaudo para empresa con varios puntos de venta."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <!-- Construcción -->
+    <tr><td><span class="priority-dot p-high"></span>6</td>
+      <td class="title-cell"><div class="sector-name">Construcción / Obras <span class="mrr-badge">MRR $33 · Core</span></div>IVA en contratos de administración delegada: guía con la DIAN</td>
+      <td class="why-cell">17 solicitudes. Citan Art. 1.3.1.7.9 del Decreto 1625 y Oficio 900421.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-cont">Contador</span></td>
+      <td></td></tr>
+    <tr><td>7</td>
+      <td class="title-cell"><div class="sector-name">Construcción</div>Nómina de obra: cómo manejar personal eventual sin errores</td>
+      <td class="why-cell">Dashboard: gap = Nómina. Constructoras en Pereira y Sogamoso necesitan nómina.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-nom">Nómina</span></td></tr>
+    <tr><td>8</td>
+      <td class="title-cell"><div class="sector-name">Construcción</div>Centros de costos por obra en Alegra: cómo parametrizarlos</td>
+      <td class="why-cell">"Necesitamos configurar estructura contable y centros de costos desde cero."</td>
+      <td><span class="audience-tag at-cont">Contador</span></td>
+      <td></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <!-- Serv. Profesionales -->
+    <tr><td><span class="priority-dot p-med"></span>9</td>
+      <td class="title-cell"><div class="sector-name">Serv. Profesionales <span class="mrr-badge">MRR $31</span></div>Cómo automatizar la nómina de tu firma en 20 min con Alegra</td>
+      <td class="why-cell">90 menciones. Dashboard: gap = Nómina. Agencias y consultoras la necesitan.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-nom">Nómina</span></td></tr>
+    <tr><td>10</td>
+      <td class="title-cell"><div class="sector-name">Serv. Profesionales</div>Paso a paso: migrar de Siigo a Alegra para firmas de servicios</td>
+      <td class="why-cell">19 solicitudes piden migración desde Siigo/Helisa. Firmas de investigación de mercados, agencias de publicidad.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <!-- Salud -->
+    <tr><td><span class="priority-dot p-med"></span>11</td>
+      <td class="title-cell"><div class="sector-name">Salud / Clínicas <span class="mrr-badge">MRR $43</span></div>Nómina para clínicas e IPS: cómo evitar errores costosos</td>
+      <td class="why-cell">11 solicitudes. IPS migrando equipo contable completo a Alegra. Dashboard: gap = Nómina.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-cont">Contador</span></td>
+      <td><span class="gap-tag gap-nom">Nómina</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <!-- Freelancers exterior -->
+    <tr><td><span class="priority-dot p-med"></span>12</td>
+      <td class="title-cell"><div class="sector-name">Freelancers / Ingresos del exterior</div>Cómo declarar ingresos de YouTube, Meta y plataformas extranjeras ante la DIAN</td>
+      <td class="why-cell">41 menciones. Creadores de contenido, traders Forex, consultores internacionales. Art. 481 ET.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    <tr><td>13</td>
+      <td class="title-cell"><div class="sector-name">Freelancers</div>Para contadores: cómo asesorar a freelancers con clientes en el exterior</td>
+      <td class="why-cell">Nicho creciente. Contadores que dominen este tema atraerán clientes de la Red.</td>
+      <td><span class="audience-tag at-cont">Contador</span></td>
+      <td></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <!-- E-commerce -->
+    <tr><td><span class="priority-dot p-low"></span>14</td>
+      <td class="title-cell"><div class="sector-name">E-commerce <span class="mrr-badge">MRR $28</span></div>Conecta tu tienda online y olvídate de reconciliar a mano</td>
+      <td class="why-cell">7 solicitudes. Venden en Mercado Libre. Dashboard: gap = POS + Conciliación.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-pos">POS</span><span class="gap-tag gap-conc">Conciliación</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <!-- TRANSVERSALES COL -->
+    <tr style="background:#F8F7F4"><td><span class="priority-dot p-high"></span>15</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--co)">&#128293; Transversal Colombia</div>Declaración exógena en Alegra: formatos 1001, 1007 y 2276</td>
+      <td class="why-cell">26 solicitudes urgentes. Contadores no saben usar Alegra para exógena.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-cont">Contador</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    <tr style="background:#F8F7F4"><td>16</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--co)">&#128293; Transversal Colombia</div>Régimen simple de tributación: guía completa 2026</td>
+      <td class="why-cell">40 menciones de RST. Pymes cambiándose sin saber si les conviene.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    <tr style="background:#F8F7F4"><td>17</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--co)">&#128293; Transversal Colombia</div>Cómo parametrizar el catálogo de cuentas en Alegra por tipo de empresa</td>
+      <td class="why-cell">37 solicitudes piden parametrización. Es el dolor #1 de pymes que ya tienen Alegra.</td>
+      <td><span class="audience-tag at-cont">Contador</span><span class="audience-tag at-pyme">Pyme</span></td>
+      <td></td></tr>
+    <tr style="background:#F8F7F4"><td>18</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--co)">&#128293; Transversal Colombia</div>Qué hacer cuando tu contador no usa tu software contable</td>
+      <td class="why-cell">"Estamos en el punto de decidir si quitar Alegra o cambiar de contador."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================================================ -->
+<!-- MÉXICO -->
+<!-- ============================================================ -->
+<div class="country-section">
+  <div class="country-header">
+    <span class="country-flag">&#127474;&#127485;</span>
+    <span class="country-name">México</span>
+  </div>
+  <div class="country-stats">
+    <span class="cs" style="background:var(--mx-bg);color:var(--mx)">142 solicitudes (18%)</span>
+    <span class="cs" style="background:var(--mx-bg);color:var(--mx)">~8 promotores (2%)</span>
+    <span class="cs" style="background:#F1F1EE;color:var(--text2)">CDMX · Querétaro · Cancún · Guadalajara</span>
+  </div>
+
+  <div class="insight-bar" style="background:var(--mx-bg);border-color:var(--mx)">
+    <strong>Alerta de cruce:</strong> México tiene 18% de las solicitudes pero solo 2% de los promotores. Hay demanda masiva de pymes buscando contador, pero la base de clientes fieles es mínima. <strong>Oportunidad: contenido SEO agresivo sobre SAT para captar mercado.</strong> Transporte ($138 MRR) es el sector con mayor valor pero está subrepresentado. Las ferreterías que sí existen son Core (71%).
+  </div>
+
+  <table class="content-table">
+    <thead><tr><th style="width:30px">#</th><th>Sector × Artículo</th><th>Dolor real (solicitudes)</th><th>Audiencia</th><th>Upsell</th></tr></thead>
+    <tbody>
+    <tr><td><span class="priority-dot p-high"></span>1</td>
+      <td class="title-cell"><div class="sector-name">Transporte / Logística <span class="mrr-badge">MRR $138 · Core</span></div>Trazabilidad financiera de cada ruta + IVA cruzado para transportistas</td>
+      <td class="why-cell">11 solicitudes. "Somos pyme en transporte de carga, persona física → SA de CV. Problema fiscal enorme."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-multi">Multipaís</span></td></tr>
+    <tr><td>2</td>
+      <td class="title-cell"><div class="sector-name">Transporte</div>Para contadores: cómo llevar la contabilidad de una flotilla con Alegra</td>
+      <td class="why-cell">Sector con mayor MRR. Contadores especializados aquí son muy valiosos para la Red.</td>
+      <td><span class="audience-tag at-cont">Contador</span></td>
+      <td></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr><td><span class="priority-dot p-high"></span>3</td>
+      <td class="title-cell"><div class="sector-name">Ferreterías <span class="mrr-badge">Core 71%</span></div>Control de inventario y POS para ferreterías: guía práctica</td>
+      <td class="why-cell">Dashboard: ferreterías en MEX son Core. Solicitudes: retail pide POS multi-sucursal.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr><td><span class="priority-dot p-high"></span>4</td>
+      <td class="title-cell"><div class="sector-name">Serv. Profesionales</div>RESICO vs Régimen General para personas físicas con actividad empresarial</td>
+      <td class="why-cell">25 solicitudes urgentes sobre SAT. "Mi principal necesidad es ponerme al corriente con mis declaraciones."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    <tr><td>5</td>
+      <td class="title-cell"><div class="sector-name">Serv. Profesionales</div>Regularización fiscal urgente ante el SAT: paso a paso para pymes</td>
+      <td class="why-cell">"Tengo Opinión de Cumplimiento negativa de 2017, declaraciones omitidas. Necesito regularizarme."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr><td><span class="priority-dot p-med"></span>6</td>
+      <td class="title-cell"><div class="sector-name">Salud</div>Contabilidad para consultorios médicos en México: CFDI y declaraciones</td>
+      <td class="why-cell">7 solicitudes. Médico en Playa del Carmen: "me urge un contador." Dashboard: salud presente en MEX.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-nom">Nómina</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr><td><span class="priority-dot p-med"></span>7</td>
+      <td class="title-cell"><div class="sector-name">Gastronomía</div>Facturación electrónica CFDI para restaurantes y negocios de alimentos</td>
+      <td class="why-cell">"Necesito implementar sistema de facturación gratuito de DIAN para restaurante." Gorditas, food trucks.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr style="background:#F8F7F4"><td><span class="priority-dot p-high"></span>8</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--mx)">&#128293; Transversal México</div>Renovación de FIEL y CSD ante el SAT: guía paso a paso</td>
+      <td class="why-cell">Múltiples solicitudes pidiendo ayuda con FIEL y CSD. Trámite recurrente.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    <tr style="background:#F8F7F4"><td>9</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--mx)">&#128293; Transversal México</div>Empresa colombiana operando en México: cómo manejar contabilidad binacional</td>
+      <td class="why-cell">"Somos empresa colombiana registrada en México, agencia de publicidad."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-cont">Contador</span></td>
+      <td><span class="gap-tag gap-multi">Multipaís</span></td></tr>
+    <tr style="background:#F8F7F4"><td>10</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--mx)">&#128293; Transversal México</div>Cómo migrar de persona física a SA de CV sin caos contable</td>
+      <td class="why-cell">"Empezamos como persona física, abrimos SA de CV por requerimiento de clientes. Problema enorme."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================================================ -->
+<!-- REP. DOMINICANA -->
+<!-- ============================================================ -->
+<div class="country-section">
+  <div class="country-header">
+    <span class="country-flag">&#127465;&#127476;</span>
+    <span class="country-name">República Dominicana</span>
+  </div>
+  <div class="country-stats">
+    <span class="cs" style="background:var(--rd-bg);color:var(--rd)">29 solicitudes (4%)</span>
+    <span class="cs" style="background:var(--rd-bg);color:var(--rd)">~45 promotores (11%)</span>
+    <span class="cs" style="background:#F1F1EE;color:var(--text2)">Santo Domingo</span>
+  </div>
+
+  <div class="insight-bar" style="background:var(--rd-bg);border-color:var(--rd)">
+    <strong>Cruce clave:</strong> RD tiene más promotores (45) que solicitudes (29). La base de clientes fieles es fuerte, pero la Red no está generando demanda. <strong>Hotel/Turismo aparece en el dashboard pero en cero solicitudes</strong> — es un sector invisible que necesita contenido propio. El dolor #1 es parametrizar Alegra para cumplir con DGII (ITBIS, 606, 607).
+  </div>
+
+  <table class="content-table">
+    <thead><tr><th style="width:30px">#</th><th>Sector × Artículo</th><th>Dolor real (solicitudes)</th><th>Audiencia</th><th>Upsell</th></tr></thead>
+    <tbody>
+    <tr><td><span class="priority-dot p-high"></span>1</td>
+      <td class="title-cell"><div class="sector-name">Hotel / Turismo <span class="mrr-badge">MRR $74</span></div>Contabilidad para hoteles y negocios turísticos en RD: ITBIS y DGII</td>
+      <td class="why-cell">0 solicitudes pero 2do sector en promotores RD. Contenido inexistente = oportunidad de ser primeros.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+    <tr><td>2</td>
+      <td class="title-cell"><div class="sector-name">Hotel / Turismo</div>Para contadores: cómo asesorar hoteles y Airbnb con Alegra en RD</td>
+      <td class="why-cell">Sector con $74 MRR. Necesita contadores especializados en la Red.</td>
+      <td><span class="audience-tag at-cont">Contador</span></td>
+      <td></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr><td><span class="priority-dot p-high"></span>3</td>
+      <td class="title-cell"><div class="sector-name">Salud</div>Nómina y TSS para clínicas en República Dominicana</td>
+      <td class="why-cell">Dashboard: Salud es sector top en RD. Solicitudes piden "ITBIS, 606, 607, nómina y TSS".</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-nom">Nómina</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr><td><span class="priority-dot p-med"></span>4</td>
+      <td class="title-cell"><div class="sector-name">Food & Beverages <span class="mrr-badge">MRR $19</span></div>De caja registradora a sistema inteligente: POS + Nómina para negocios de comida</td>
+      <td class="why-cell">"Tenemos repostería en Santo Domingo, probando Alegra. ITBIS, 606, 607, nómina, 2 empleados."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-pos">POS</span><span class="gap-tag gap-nom">Nómina</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr><td><span class="priority-dot p-med"></span>5</td>
+      <td class="title-cell"><div class="sector-name">Transporte <span class="mrr-badge">MRR $138</span></div>Contabilidad para empresas de transporte en RD: trazabilidad por ruta</td>
+      <td class="why-cell">Dashboard: transporte presente en RD. MRR más alto de todos los sectores.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td><span class="gap-tag gap-multi">Multipaís</span></td></tr>
+
+    <tr><td colspan="5" style="padding:0"><div class="section-divider"></div></td></tr>
+
+    <tr style="background:#F8F7F4"><td><span class="priority-dot p-high"></span>6</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--rd)">&#128293; Transversal RD</div>Cómo configurar Alegra para cumplir con la DGII: ITBIS, 606 y 607</td>
+      <td class="why-cell">6 solicitudes piden parametrización. Es el dolor #1. "Tengo situaciones ante la DGII."</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-cont">Contador</span></td>
+      <td></td></tr>
+    <tr style="background:#F8F7F4"><td>7</td>
+      <td class="title-cell"><div class="sector-name" style="color:var(--rd)">&#128293; Transversal RD</div>Catálogo de cuentas y parametrización contable en Alegra para RD</td>
+      <td class="why-cell">"Deseo contratar asesor para actualizar catálogo de cuentas, registrar gastos, compra internacional, DGII y DGA."</td>
+      <td><span class="audience-tag at-cont">Contador</span><span class="audience-tag at-red">→ Red</span></td>
+      <td></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================================================ -->
+<!-- COSTA RICA -->
+<!-- ============================================================ -->
+<div class="country-section">
+  <div class="country-header">
+    <span class="country-flag">&#127464;&#127479;</span>
+    <span class="country-name">Costa Rica</span>
+  </div>
+  <div class="country-stats">
+    <span class="cs" style="background:var(--cr-bg);color:var(--cr)">0 solicitudes</span>
+    <span class="cs" style="background:var(--cr-bg);color:var(--cr)">~16 promotores (4%)</span>
+    <span class="cs" style="background:#F1F1EE;color:var(--text2)">Retail · Tecnología · Serv. Esp.</span>
+  </div>
+
+  <div class="insight-bar" style="background:var(--cr-bg);border-color:var(--cr)">
+    <strong>Anomalía:</strong> Costa Rica tiene 16 promotores activos pero <strong>cero solicitudes a la Red de Profesionales</strong>. Esto indica que la Red no está habilitada o visible para CRI, o que las pymes costarricenses no saben que existe. <strong>Prioridad: activar la Red en CRI</strong> y crear contenido local que genere demanda.
+  </div>
+
+  <table class="content-table">
+    <thead><tr><th style="width:30px">#</th><th>Sector × Artículo</th><th>Justificación</th><th>Audiencia</th><th>Upsell</th></tr></thead>
+    <tbody>
+    <tr><td><span class="priority-dot p-med"></span>1</td>
+      <td class="title-cell"><div class="sector-name">Retail / Tecnología</div>Facturación electrónica en Costa Rica: cómo cumplir con Hacienda usando Alegra</td>
+      <td class="why-cell">Dashboard: retail y tech son los sectores principales. Sin contenido local no hay demanda.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+    <tr><td>2</td>
+      <td class="title-cell"><div class="sector-name">Transversal CRI</div>Guía fiscal para pymes en Costa Rica: regímenes, IVA y obligaciones</td>
+      <td class="why-cell">Contenido base necesario para que pymes CRI descubran Alegra y la Red.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td></td></tr>
+    <tr><td>3</td>
+      <td class="title-cell"><div class="sector-name">Transversal CRI</div>¿Eres contador en Costa Rica? Únete a la Red de Profesionales de Alegra</td>
+      <td class="why-cell">Sin contadores en la Red CRI, no hay oferta. Hay que reclutar primero.</td>
+      <td><span class="audience-tag at-cont">Contador</span></td>
+      <td></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================================================ -->
+<!-- PANAMÁ -->
+<!-- ============================================================ -->
+<div class="country-section">
+  <div class="country-header">
+    <span class="country-flag">&#127477;&#127462;</span>
+    <span class="country-name">Panamá</span>
+  </div>
+  <div class="country-stats">
+    <span class="cs" style="background:var(--pa-bg);color:var(--pa)">8 solicitudes</span>
+    <span class="cs" style="background:var(--pa-bg);color:var(--pa)">~8 promotores (2%)</span>
+    <span class="cs" style="background:#F1F1EE;color:var(--text2)">Panama City · Retail</span>
+  </div>
+
+  <div class="insight-bar" style="background:var(--pa-bg);border-color:var(--pa)">
+    <strong>Mercado pequeño pero balanceado:</strong> misma cantidad de promotores y solicitudes. Retail es el sector principal. Contenido mínimo viable: una guía fiscal local y una pieza de reclutamiento de contadores.
+  </div>
+
+  <table class="content-table">
+    <thead><tr><th style="width:30px">#</th><th>Sector × Artículo</th><th>Justificación</th><th>Audiencia</th><th>Upsell</th></tr></thead>
+    <tbody>
+    <tr><td>1</td>
+      <td class="title-cell"><div class="sector-name">Retail</div>Contabilidad y facturación para comercios en Panamá con Alegra</td>
+      <td class="why-cell">Retail es el sector dominante. 8 solicitudes piden servicios contables generales.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span><span class="audience-tag at-red">→ Red</span></td>
+      <td><span class="gap-tag gap-pos">POS</span></td></tr>
+    <tr><td>2</td>
+      <td class="title-cell"><div class="sector-name">Transversal PAN</div>Guía fiscal para pymes en Panamá: ITBMS, obligaciones y Alegra</td>
+      <td class="why-cell">Contenido base necesario. Sin contenido local, Panamá no crece.</td>
+      <td><span class="audience-tag at-pyme">Pyme</span></td>
+      <td></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- RESUMEN EJECUTIVO -->
+<div class="note-box">
+  <strong style="font-size:15px">Resumen ejecutivo del cruce</strong><br><br>
+  <strong>1. POS es la jugada #1 en contenido.</strong> 83% de los promotores solo usan Contabilidad. Restaurantes, retail y food service piden POS en las solicitudes y no lo adoptan según el dashboard. Cada artículo de POS tiene triple ROI: tráfico SEO + conversión en la Red + upsell de producto.<br><br>
+  <strong>2. México es el mayor gap entre demanda y base.</strong> 18% de solicitudes vs 2% de promotores. Hay hambre de contadores, pero la base de clientes fieles es mínima. Contenido agresivo sobre SAT (FIEL, RESICO, regularización) puede capturar mercado antes que la competencia.<br><br>
+  <strong>3. Hotel/Turismo en RD es un sector fantasma.</strong> Aparece en el dashboard con MRR $74 pero tiene cero solicitudes. No hay contenido para este sector en RD — el primero que lo produzca gana la conversación.<br><br>
+  <strong>4. Costa Rica necesita activación, no solo contenido.</strong> 16 promotores y cero solicitudes significa que la Red no funciona allá. Prioridad: reclutar contadores CRI + crear contenido fiscal local.<br><br>
+  <strong>5. Contadores como audiencia.</strong> 11 de los 48 artículos propuestos son para contadores. No solo atraen tráfico — alimentan la oferta de la Red. Sin contadores especializados en transporte, turismo o freelancers, la Red no puede cubrir esos sectores.<br><br>
+  <strong>6. Transporte = sector premium.</strong> MRR $138 (4x el promedio). Pocas cuentas pero muy valiosas. Contenido especializado aquí es MOFU/Core, no TOFU/Lite.<br><br>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);font-size:11px;color:var(--text3)">
+    Fuentes: 830 solicitudes Red de Profesionales (ene 2025 – mar 2026) + 412 cuentas NPS Promotor (dashboard de inteligencia sectorial) · Equipo IE · blog.alegra.com
+  </div>
+</div>
+
+</div>
+</body>
+</html>
